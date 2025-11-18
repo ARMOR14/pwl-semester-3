@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 5px;
+}
+
+table {
+    margin-top: 20px;
+}
+
+button {
+    padding: 5px 15px;
+}
